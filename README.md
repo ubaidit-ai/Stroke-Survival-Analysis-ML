@@ -15,10 +15,18 @@ In observational healthcare data, baseline characteristics such as bmi, age, glu
 Can Propensity Score Matching Reduce Confounding in Stroke Risk Analysis?
 
 ## Workflow
-### Propensity Score Estimation: Fitted a 'Logistic Regression' model to standardized clinical covariates ("StandardScaler" strictly applied to model features) to estimate exposure probabilities without mutating raw columns downstream.
-### 1:1 Nearest_Neighbor Matching: Propensity score proximity was used to estimate Matched exposed and unexposed individuals.
-### Balance Diagnostic: Evaluated pre-matching and post-matching propensity score overlapp using Kernal Density Estimate (KDE) Plots.
-### Survival and Hyposthesis Testing: Estimated Stroke-free survival curve using 'KaplanMeierFitter' and tested cohort separation using 'logrank_test'. 
+
+### Propensity Score Estimation: 
+Fitted a 'Logistic Regression' model to standardized clinical covariates ("StandardScaler" strictly applied to model features) to estimate exposure probabilities without mutating raw columns downstream.
+
+### 1:1 Nearest_Neighbor Matching: 
+Propensity score proximity was used to estimate Matched exposed and unexposed individuals.
+
+### Balance Diagnostic:
+Evaluated pre-matching and post-matching propensity score overlapp using Kernal Density Estimate (KDE) Plots.
+
+### Survival and Hyposthesis Testing: 
+Estimated Stroke-free survival curve using 'KaplanMeierFitter' and tested cohort separation using 'logrank_test'. 
   
 ## Key Takeaways
 1. Unmatched observations can overstate true association due to baseline confounding accross age and other metabolic profiles.
